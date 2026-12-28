@@ -3,6 +3,6 @@ filename = "schizophrenia-3.7-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://drive.google.com/file/d/1wtwsPdOtUPi5m_UF6XrgGGFKEKHVXbD4/view?usp=drive_link"
+url = "https://github.com/ColtLB/schizocraft-modpack/releases/download/jars/schizophrenia-3.7-neoforge-1.21.1.jar"
 hash-format = "sha256"
-hash = "763edb686f73bbc502a16a975e26bedf7840ba1cde19887173f98b48e8473280"
+hash = "sha256:763edb686f73bbc502a16a975e26bedf7840ba1cde19887173f98b48e8473280"
