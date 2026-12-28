@@ -31,7 +31,7 @@ metafile = true
 
 [[files]]
 file = "mods/examplemod.pw.toml"
-hash = "c05152e3165de36a6511de2b3039bd2ec897a6ef49c7a7d7039dcb09a09677bc"
+hash = "d96b793adcb28c1eea9fff960057439d93a1156399c90009a999d9a96d8f3c20"
 metafile = true
 
 [[files]]
@@ -61,5 +61,5 @@ metafile = true
 
 [[files]]
 file = "mods/schizophreniamod.pw.toml"
-hash = "cf1f88e953794c76dd9f046acbc640fc10d4248014afeef1963193ba892990af"
+hash = "81cdd917ebf9fef5be896464c9c8daf1239247004e1acb104677e14f1e8e5750"
 metafile = true
