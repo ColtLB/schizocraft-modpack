@@ -1,0 +1,8 @@
+name = "examplemod"
+filename = "examplemod-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://drive.google.com/file/d/1ZtvRl2E2gre_T2kaVhM8F9vLl3tDfAS_/view?usp=sharing"
+hash-format = "sha256"
+hash = "76fdc14bd778d979528a317b3abdc3420ef47516edc53530f2d8a0694c3e9877"
