@@ -1,0 +1,5 @@
+hash-format = "sha256"
+
+[[files]]
+file = "README.md"
+hash = "36e019373fe83c2bc7b31fd5011ecee26d8dcf433797b84f69ac41d857c84224"
