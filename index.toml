@@ -150,6 +150,11 @@ hash = "87761c7546a40d43764d7a53253267530b3be88ddc248006e173de1311e26b03"
 metafile = true
 
 [[files]]
+file = "mods/map4image.pw.toml"
+hash = "a4a0c1221e96be52fa625695b0669afcda7a2995c516fab800846e42be5c936b"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "6f58d8d46e899edf8825be7debebe72ce0f78eac9c415d886509f6de019078d7"
 metafile = true
