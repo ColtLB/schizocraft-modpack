@@ -5,4 +5,4 @@ side = "both"
 [download]
 url = "https://github.com/ColtLB/schizocraft-modpack/releases/download/jars/examplemod-1.0.0.jar"
 hash-format = "sha256"
-hash = "76fdc14bd778d979528a317b3abdc3420ef47516edc53530f2d8a0694c3e9877"
+hash = "33ec2e57df00e82ef4f4ed875c78d44ef51ac707a8399b341dc9bc8c5afe961d"
