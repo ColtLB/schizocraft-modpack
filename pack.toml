@@ -1,12 +1,12 @@
 name = "Schizocraft"
 author = "ColtLB"
-version = "1.0.0"
+version = "1.0.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3eef8030198f595d972daf9d833bf73071106fae0b3497212615586314f509c3"
+hash = "905e4eafa502a4db520957c131f71b90508b06a9c7a0d52cf896fa398303c2ce"
 
 [versions]
 minecraft = "1.21.1"

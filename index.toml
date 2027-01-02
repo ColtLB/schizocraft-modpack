@@ -91,7 +91,7 @@ metafile = true
 
 [[files]]
 file = "mods/examplemod.pw.toml"
-hash = "f4afdc4290dc6b1a742005331033357ea634ac25bffa4055d7b1692795d853e2"
+hash = "23170f2f09a2a4e010dec9a89f730899142c9b52fcc841d27966b7c28d0bd5ca"
 metafile = true
 
 [[files]]

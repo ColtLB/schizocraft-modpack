@@ -1,8 +1,8 @@
-name = "examplemod"
-filename = "examplemod-1.0.0.jar"
+name = "Lucky God"
+filename = "luckygod-1.0.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/ColtLB/schizocraft-modpack/releases/download/jars/examplemod-1.0.0.jar"
+url = "https://github.com/ColtLB/schizocraft-modpack/releases/download/jars/luckygod-1.0.1.jar"
 hash-format = "sha256"
 hash = "33ec2e57df00e82ef4f4ed875c78d44ef51ac707a8399b341dc9bc8c5afe961d"
